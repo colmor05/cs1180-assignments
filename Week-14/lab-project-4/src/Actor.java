@@ -34,6 +34,7 @@ public class Actor {
             maxDamage = 10;
         }
         
+        // Places actor in the starting location
         this.row = 0;
         this.col = 0;
     }
@@ -70,10 +71,7 @@ public class Actor {
      * @return true if the other actor is in any direction
      */
     public boolean inAdjacentRoom(Actor other) {
-        int rowDifference = Math.abs(row - other.row);
-        int colDifference = Math.abs(col - other.col);
-
-        return rowDifference + colDifference == 1;
+        return Math.abs(row - other.row) + Math.abs(col - other.col) == 1;
     }
 
     /**
@@ -83,7 +81,7 @@ public class Actor {
     public void hit(Actor other) {
         // GeeksForGeeks showed how to generage random numbers (https://www.geeksforgeeks.org/java/generating-random-numbers-in-java/)
         Random rand = new Random();
-        int damage = rand.nextInt(maxDamage);
+        int damage = rand.nextInt(maxDamage) + 1;
 
         other.health -= damage;
 

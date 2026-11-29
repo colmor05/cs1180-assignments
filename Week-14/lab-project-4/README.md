@@ -1,18 +1,45 @@
-## Getting Started
+# Project 4: Catacomb Crawler
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+## Project Description
+Catacomb Crawler is a text-based Java game where the player controls a hero exploring a catacomb filled with monsters. The goal is to reach the exit in the southeast corner.
 
-## Folder Structure
+The game uses object oriented programming to create the hero and monsters. It also uses random numbers to place monsters and determine damage during battles.
 
-The workspace contains two folders by default, where:
+## Project Guide
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+### Dependencies
+* Java Development Kit (JDK)
+* VSCode or another Java IDE.
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+### How to run the project
+**1.** Open a terminal
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+**2.** Compile both files using `javac Actor.java Main.java`
 
-## Dependency Management
+**3.** Run the game using `java Main`
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+### How to play the game
+**1.** Enter the character's name.
+
+**2.** Choose a catacomb size between 5 and 10.
+
+**3.** The hero starts in the northwest corner with 100 health.
+
+**4.** Enter a direction to move.
+
+* North
+* South
+* East
+* West
+
+**5.** Fight monsters entering rooms they are occupying.
+
+**6.** Each movement will cost the hero 2 health points.
+
+**7.** Reach the southeast corner to escape the catacomb.
+
+## Lessons Learned
+
+* Use ArrayLists to store and manage monsters
+* Implement character movement and combat
+* Fixed a bug where monsters were being created but said it sniffed 0 monsters 
